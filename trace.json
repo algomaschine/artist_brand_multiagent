@@ -1,0 +1,114 @@
+[
+  {
+    "ts_ms": 1776699237377,
+    "who": "metrics",
+    "kind": "timing",
+    "payload": {
+      "seconds": 0.0058
+    }
+  },
+  {
+    "ts_ms": 1776699237377,
+    "who": "brief_agent",
+    "kind": "prompt",
+    "payload": {
+      "model": "google/flan-t5-large",
+      "prompt_version": "v2",
+      "hash": "7199d35b523dd83f"
+    }
+  },
+  {
+    "ts_ms": 1776699237378,
+    "who": "copygen_agent",
+    "kind": "prompt",
+    "payload": {
+      "model": "google/flan-t5-large",
+      "prompt_version": "v2",
+      "hash": "da9fdcb3b0dc8cd6"
+    }
+  },
+  {
+    "ts_ms": 1776699237378,
+    "who": "brief",
+    "kind": "timing",
+    "payload": {
+      "seconds": 0.0009
+    }
+  },
+  {
+    "ts_ms": 1776699237378,
+    "who": "copygen",
+    "kind": "timing",
+    "payload": {
+      "seconds": 0.0009
+    }
+  },
+  {
+    "ts_ms": 1776699237378,
+    "who": "experiment_planner_agent",
+    "kind": "prompt",
+    "payload": {
+      "model": "google/flan-t5-large",
+      "prompt_version": "v2",
+      "hash": "7abff90da75e266f"
+    }
+  },
+  {
+    "ts_ms": 1776699237379,
+    "who": "experiment",
+    "kind": "timing",
+    "payload": {
+      "seconds": 0.0007
+    }
+  },
+  {
+    "ts_ms": 1776699237379,
+    "who": "evaluation",
+    "kind": "timing",
+    "payload": {
+      "seconds": 0.0007
+    }
+  },
+  {
+    "ts_ms": 1776699237379,
+    "who": "compliance_agent",
+    "kind": "prompt",
+    "payload": {
+      "model": "google/flan-t5-large",
+      "prompt_version": "v2",
+      "hash": "4ba3613deb4fdbf6"
+    }
+  },
+  {
+    "ts_ms": 1776699237379,
+    "who": "compliance",
+    "kind": "timing",
+    "payload": {
+      "seconds": 0.0009
+    }
+  },
+  {
+    "ts_ms": 1776699237379,
+    "who": "integrations",
+    "kind": "timing",
+    "payload": {
+      "seconds": 0.0002
+    }
+  },
+  {
+    "ts_ms": 1776699237380,
+    "who": "report",
+    "kind": "timing",
+    "payload": {
+      "seconds": 0.0003
+    }
+  },
+  {
+    "ts_ms": 1776699237380,
+    "who": "orchestrator",
+    "kind": "duration",
+    "payload": {
+      "seconds": 0.0095
+    }
+  }
+]

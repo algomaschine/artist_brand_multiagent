@@ -1,0 +1,24 @@
+{
+  "concept": "Spring Guild Wars: Titan Siege",
+  "hook": "PvP Arena",
+  "channel": "meta+tiktok",
+  "top3": [
+    {
+      "copy": "1) Spring Guild Wars: Titan Siege is live — enter the PvP Arena. Play now.",
+      "score": 100,
+      "reasons": []
+    },
+    {
+      "copy": "2) Rally your guild for Spring Guild Wars: Titan Siege. Dominate the PvP Arena. Install.",
+      "score": 100,
+      "reasons": []
+    },
+    {
+      "copy": "5) Tactical RPG PvP Arena: build a squad and win in Spring Guild Wars: Titan Siege. Play now.",
+      "score": 100,
+      "reasons": []
+    }
+  ],
+  "rule_scan": "PASS",
+  "notes": "Approve top3 copies for launch; if FAIL, edit and re-run."
+}
